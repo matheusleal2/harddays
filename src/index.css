@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-surface-container-lowest/80 backdrop-blur-xl rounded-xl shadow-ambient border border-outline-variant/15;
+  }
+  .glass-card-low {
+    @apply bg-surface-container-low/80 backdrop-blur-md rounded-xl shadow-ambient border border-outline-variant/15;
+  }
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-primary-container text-white rounded-full font-semibold transition-all hover:opacity-90;
+  }
+  .ghost-input {
+    @apply bg-surface-container-highest rounded-xl px-4 py-3 border outline-none border-outline-variant/15 focus:border-primary/40 focus:ring-1 focus:ring-primary/40 transition-colors;
+  }
+}
